@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини Duolingo Клон</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Шапка: Прогресс и Жизни -->
+        <header class="header">
+            <button class="close-btn">✕</button>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress"></div>
+            </div>
+            <div class="hearts-container">
+                <span class="heart-icon">❤️</span>
+                <span id="lives-count">3</span>
+            </div>
+        </header>
+
+        <!-- Основной контент задания -->
+        <main class="main-content">
+            <h1 class="task-title">Переведите это предложение</h1>
+            
+            <div class="prompt-container">
+                <div class="mascot">🦉</div>
+                <div class="speech-bubble">
+                    <p id="foreign-text">Hello, how are you?</p>
+                </div>
+            </div>
+
+            <!-- Варианты ответов -->
+            <div class="options-grid" id="options-container">
+                <!-- Кнопки генерируются динамически через JS -->
+            </div>
+        </main>
+
+        <!-- Подвал с кнопкой проверки -->
+        <footer class="footer" id="footer-panel">
+            <div class="footer-content">
+                <div class="feedback-message" id="feedback-text"></div>
+                <button class="check-btn" id="action-btn" disabled>Проверить</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
